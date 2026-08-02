@@ -1,0 +1,16 @@
+fastapi
+python-socketio[asyncio_server]
+uvicorn[standard]
+Pillow
+numpy
+opencv-python==4.10.0.84
+ultralytics
+sounddevice
+librosa
+python-jose[cryptography]
+# Password hashing uses the `bcrypt` package directly (see auth.py).
+# passlib 1.7.4 is unmaintained and crashes on bcrypt >= 4.1, so it is no
+# longer a dependency.
+bcrypt>=4.0.1
+pydantic[email]
+python-multipart

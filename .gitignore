@@ -1,0 +1,33 @@
+# Python environments and generated files
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+
+# Node dependencies and build output
+node_modules/
+dist/
+build/
+
+# Local configuration, secrets, and runtime output
+.env
+.env.*
+*.log
+socket_token.txt
+.claude/
+
+# Large local datasets and downloaded model artifacts
+archive/
+archive (2)/
+archive (4)/
+*.onnx
+*.pt
+*.npz
+backend/Ultralytics/
+backend/*_store.json
+backend/*_store.json.bak
+
+# Editor and OS metadata
+.DS_Store
+Thumbs.db
+.vscode/
